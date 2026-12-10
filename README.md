@@ -1,5 +1,6 @@
 # lowfield-mri-sim
 
+<img width="1376" height="1000" alt="image" src="https://github.com/user-attachments/assets/08f34a2c-30e1-4959-9b27-919fca9f2832" />
 
 # lowfield-mri-sim
 
